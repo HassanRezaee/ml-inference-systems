@@ -1,0 +1,662 @@
+[
+  {
+    "rate": 150,
+    "arm": "serial_fp32",
+    "trials": 2,
+    "goodput_rps": 150.36641660664407,
+    "goodput_rps_range": [
+      150.3633169685022,
+      150.3695162447859
+    ],
+    "throughput_rps": 150.36641660664407,
+    "throughput_rps_range": [
+      150.3633169685022,
+      150.3695162447859
+    ],
+    "success_fraction": 1.0,
+    "success_fraction_range": [
+      1.0,
+      1.0
+    ],
+    "slo_fraction_all": 1.0,
+    "slo_fraction_all_range": [
+      1.0,
+      1.0
+    ],
+    "p95_ms": 4.0611174666935295,
+    "p95_ms_range": [
+      3.9845570000352373,
+      4.137677933351821
+    ],
+    "p99_ms": 6.189958486671677,
+    "p99_ms_range": [
+      5.731131080008248,
+      6.6487858933351065
+    ],
+    "cache_hit_fraction": 0.0,
+    "cache_hit_fraction_range": [
+      0.0,
+      0.0
+    ],
+    "mean_batch": 1.0,
+    "mean_batch_range": [
+      1.0,
+      1.0
+    ],
+    "dispatch_lag_p95_ms": 1.114137600001186,
+    "dispatch_lag_p95_ms_range": [
+      1.106700933337379,
+      1.121574266664993
+    ],
+    "requests": 450,
+    "successes": 450,
+    "rejected": 0,
+    "timeouts": 0,
+    "other_errors": 0
+  },
+  {
+    "rate": 150,
+    "arm": "batch_fp32",
+    "trials": 2,
+    "goodput_rps": 150.18534287490564,
+    "goodput_rps_range": [
+      150.16501613600647,
+      150.20566961380482
+    ],
+    "throughput_rps": 150.18534287490564,
+    "throughput_rps_range": [
+      150.16501613600647,
+      150.20566961380482
+    ],
+    "success_fraction": 1.0,
+    "success_fraction_range": [
+      1.0,
+      1.0
+    ],
+    "slo_fraction_all": 1.0,
+    "slo_fraction_all_range": [
+      1.0,
+      1.0
+    ],
+    "p95_ms": 5.5360019666750295,
+    "p95_ms_range": [
+      5.4897926000194275,
+      5.582211333330632
+    ],
+    "p99_ms": 6.840271286667981,
+    "p99_ms_range": [
+      6.813618160008443,
+      6.866924413327521
+    ],
+    "cache_hit_fraction": 0.0,
+    "cache_hit_fraction_range": [
+      0.0,
+      0.0
+    ],
+    "mean_batch": 1.0,
+    "mean_batch_range": [
+      1.0,
+      1.0
+    ],
+    "dispatch_lag_p95_ms": 1.0867023666605746,
+    "dispatch_lag_p95_ms_range": [
+      1.0779906000266237,
+      1.0954141332945253
+    ],
+    "requests": 450,
+    "successes": 450,
+    "rejected": 0,
+    "timeouts": 0,
+    "other_errors": 0
+  },
+  {
+    "rate": 150,
+    "arm": "batch_int8",
+    "trials": 2,
+    "goodput_rps": 150.16077355934044,
+    "goodput_rps_range": [
+      150.14806701480734,
+      150.17348010387354
+    ],
+    "throughput_rps": 150.16077355934044,
+    "throughput_rps_range": [
+      150.14806701480734,
+      150.17348010387354
+    ],
+    "success_fraction": 1.0,
+    "success_fraction_range": [
+      1.0,
+      1.0
+    ],
+    "slo_fraction_all": 1.0,
+    "slo_fraction_all_range": [
+      1.0,
+      1.0
+    ],
+    "p95_ms": 5.716450033332874,
+    "p95_ms_range": [
+      5.682520200025463,
+      5.750379866640286
+    ],
+    "p99_ms": 7.044359319964995,
+    "p99_ms_range": [
+      6.889541146617828,
+      7.199177493312163
+    ],
+    "cache_hit_fraction": 0.0,
+    "cache_hit_fraction_range": [
+      0.0,
+      0.0
+    ],
+    "mean_batch": 1.0,
+    "mean_batch_range": [
+      1.0,
+      1.0
+    ],
+    "dispatch_lag_p95_ms": 1.0705258999848866,
+    "dispatch_lag_p95_ms_range": [
+      1.0395413333299073,
+      1.1015104666398656
+    ],
+    "requests": 450,
+    "successes": 450,
+    "rejected": 0,
+    "timeouts": 0,
+    "other_errors": 0
+  },
+  {
+    "rate": 150,
+    "arm": "batch_cache",
+    "trials": 2,
+    "goodput_rps": 150.51937108993832,
+    "goodput_rps_range": [
+      150.47903234325915,
+      150.5597098366175
+    ],
+    "throughput_rps": 150.51937108993832,
+    "throughput_rps_range": [
+      150.47903234325915,
+      150.5597098366175
+    ],
+    "success_fraction": 1.0,
+    "success_fraction_range": [
+      1.0,
+      1.0
+    ],
+    "slo_fraction_all": 1.0,
+    "slo_fraction_all_range": [
+      1.0,
+      1.0
+    ],
+    "p95_ms": 5.37757456664849,
+    "p95_ms_range": [
+      5.222599199987598,
+      5.532549933309382
+    ],
+    "p99_ms": 6.093487999977469,
+    "p99_ms_range": [
+      5.960149906654805,
+      6.226826093300133
+    ],
+    "cache_hit_fraction": 0.7577777777777778,
+    "cache_hit_fraction_range": [
+      0.7288888888888889,
+      0.7866666666666666
+    ],
+    "mean_batch": 1.0,
+    "mean_batch_range": [
+      1.0,
+      1.0
+    ],
+    "dispatch_lag_p95_ms": 1.0986201666582929,
+    "dispatch_lag_p95_ms_range": [
+      1.0925148666615314,
+      1.1047254666550541
+    ],
+    "requests": 450,
+    "successes": 450,
+    "rejected": 0,
+    "timeouts": 0,
+    "other_errors": 0
+  },
+  {
+    "rate": 600,
+    "arm": "serial_fp32",
+    "trials": 2,
+    "goodput_rps": 249.05476470478877,
+    "goodput_rps_range": [
+      58.52318925588556,
+      439.586340153692
+    ],
+    "throughput_rps": 400.21621180975956,
+    "throughput_rps_range": [
+      287.58169344021184,
+      512.8507301793073
+    ],
+    "success_fraction": 0.6972222222222222,
+    "success_fraction_range": [
+      0.5077777777777778,
+      0.8866666666666667
+    ],
+    "slo_fraction_all": 0.43166666666666664,
+    "slo_fraction_all_range": [
+      0.10333333333333333,
+      0.76
+    ],
+    "p95_ms": 89.77375984166258,
+    "p95_ms_range": [
+      77.7538906166626,
+      101.79362906666256
+    ],
+    "p99_ms": 156.48085715333906,
+    "p99_ms_range": [
+      103.51934137332137,
+      209.44237293335675
+    ],
+    "cache_hit_fraction": 0.0,
+    "cache_hit_fraction_range": [
+      0.0,
+      0.0
+    ],
+    "mean_batch": 1.0,
+    "mean_batch_range": [
+      1.0,
+      1.0
+    ],
+    "dispatch_lag_p95_ms": 49.8253258833557,
+    "dispatch_lag_p95_ms_range": [
+      2.3921943833386172,
+      97.25845738337279
+    ],
+    "requests": 1800,
+    "successes": 1255,
+    "rejected": 101,
+    "timeouts": 444,
+    "other_errors": 0
+  },
+  {
+    "rate": 600,
+    "arm": "batch_fp32",
+    "trials": 2,
+    "goodput_rps": 597.6198213264456,
+    "goodput_rps_range": [
+      596.3510070813237,
+      598.8886355715675
+    ],
+    "throughput_rps": 598.2839093076052,
+    "throughput_rps_range": [
+      597.679183043643,
+      598.8886355715675
+    ],
+    "success_fraction": 1.0,
+    "success_fraction_range": [
+      1.0,
+      1.0
+    ],
+    "slo_fraction_all": 0.9988888888888889,
+    "slo_fraction_all_range": [
+      0.9977777777777778,
+      1.0
+    ],
+    "p95_ms": 16.295483091695925,
+    "p95_ms_range": [
+      11.3112271000233,
+      21.27973908336855
+    ],
+    "p99_ms": 20.450756729978814,
+    "p99_ms_range": [
+      13.778090429991604,
+      27.123423029966027
+    ],
+    "cache_hit_fraction": 0.0,
+    "cache_hit_fraction_range": [
+      0.0,
+      0.0
+    ],
+    "mean_batch": 3.740187778974912,
+    "mean_batch_range": [
+      3.3707865168539324,
+      4.109589041095891
+    ],
+    "dispatch_lag_p95_ms": 1.407071449995101,
+    "dispatch_lag_p95_ms_range": [
+      1.213358466654313,
+      1.600784433335889
+    ],
+    "requests": 1800,
+    "successes": 1800,
+    "rejected": 0,
+    "timeouts": 0,
+    "other_errors": 0
+  },
+  {
+    "rate": 600,
+    "arm": "batch_int8",
+    "trials": 2,
+    "goodput_rps": 574.2545442934847,
+    "goodput_rps_range": [
+      551.0154358417143,
+      597.4936527452553
+    ],
+    "throughput_rps": 597.4901349615088,
+    "throughput_rps_range": [
+      597.4866171777625,
+      597.4936527452553
+    ],
+    "success_fraction": 1.0,
+    "success_fraction_range": [
+      1.0,
+      1.0
+    ],
+    "slo_fraction_all": 0.9611111111111111,
+    "slo_fraction_all_range": [
+      0.9222222222222223,
+      1.0
+    ],
+    "p95_ms": 23.223164191634282,
+    "p95_ms_range": [
+      12.250591033301816,
+      34.19573734996675
+    ],
+    "p99_ms": 29.613425680001622,
+    "p99_ms_range": [
+      15.958017856658557,
+      43.26883350334469
+    ],
+    "cache_hit_fraction": 0.0,
+    "cache_hit_fraction_range": [
+      0.0,
+      0.0
+    ],
+    "mean_batch": 4.223722275795565,
+    "mean_batch_range": [
+      3.5294117647058822,
+      4.918032786885246
+    ],
+    "dispatch_lag_p95_ms": 2.2863377332924957,
+    "dispatch_lag_p95_ms_range": [
+      1.3934483332775471,
+      3.1792271333074438
+    ],
+    "requests": 1800,
+    "successes": 1800,
+    "rejected": 0,
+    "timeouts": 0,
+    "other_errors": 0
+  },
+  {
+    "rate": 600,
+    "arm": "batch_cache",
+    "trials": 2,
+    "goodput_rps": 599.3823421551078,
+    "goodput_rps_range": [
+      598.6283405345367,
+      600.136343775679
+    ],
+    "throughput_rps": 599.3823421551078,
+    "throughput_rps_range": [
+      598.6283405345367,
+      600.136343775679
+    ],
+    "success_fraction": 1.0,
+    "success_fraction_range": [
+      1.0,
+      1.0
+    ],
+    "slo_fraction_all": 1.0,
+    "slo_fraction_all_range": [
+      1.0,
+      1.0
+    ],
+    "p95_ms": 7.092543983318932,
+    "p95_ms_range": [
+      6.755650249994004,
+      7.42943771664386
+    ],
+    "p99_ms": 10.445082233300123,
+    "p99_ms_range": [
+      9.054942919984228,
+      11.835221546616019
+    ],
+    "cache_hit_fraction": 0.8516666666666667,
+    "cache_hit_fraction_range": [
+      0.8511111111111112,
+      0.8522222222222222
+    ],
+    "mean_batch": 1.2541019760056455,
+    "mean_batch_range": [
+      1.2293577981651376,
+      1.2788461538461537
+    ],
+    "dispatch_lag_p95_ms": 1.1155777750119,
+    "dispatch_lag_p95_ms_range": [
+      1.1064814500457487,
+      1.1246740999780511
+    ],
+    "requests": 1800,
+    "successes": 1800,
+    "rejected": 0,
+    "timeouts": 0,
+    "other_errors": 0
+  },
+  {
+    "rate": 1400,
+    "arm": "serial_fp32",
+    "trials": 2,
+    "goodput_rps": 7.676051900191931,
+    "goodput_rps_range": [
+      5.743189784580546,
+      9.608914015803316
+    ],
+    "throughput_rps": 121.79808036980347,
+    "throughput_rps_range": [
+      121.71291086684201,
+      121.88324987276492
+    ],
+    "success_fraction": 0.09071428571428572,
+    "success_fraction_range": [
+      0.09047619047619047,
+      0.09095238095238095
+    ],
+    "slo_fraction_all": 0.005714285714285714,
+    "slo_fraction_all_range": [
+      0.004285714285714286,
+      0.007142857142857143
+    ],
+    "p95_ms": 101.07546066071933,
+    "p95_ms_range": [
+      100.82457592858418,
+      101.32634539285448
+    ],
+    "p99_ms": 101.8784792321307,
+    "p99_ms_range": [
+      101.33408291431465,
+      102.42287554994675
+    ],
+    "cache_hit_fraction": 0.0,
+    "cache_hit_fraction_range": [
+      0.0,
+      0.0
+    ],
+    "mean_batch": 1.0,
+    "mean_batch_range": [
+      1.0,
+      1.0
+    ],
+    "dispatch_lag_p95_ms": 1.717960239271576,
+    "dispatch_lag_p95_ms_range": [
+      1.462014399962186,
+      1.973906078580966
+    ],
+    "requests": 4200,
+    "successes": 381,
+    "rejected": 2323,
+    "timeouts": 1496,
+    "other_errors": 0
+  },
+  {
+    "rate": 1400,
+    "arm": "batch_fp32",
+    "trials": 2,
+    "goodput_rps": 25.774974790502217,
+    "goodput_rps_range": [
+      23.147410309560264,
+      28.40253927144417
+    ],
+    "throughput_rps": 215.83317375560154,
+    "throughput_rps_range": [
+      210.2556436451724,
+      221.41070386603067
+    ],
+    "success_fraction": 0.1595238095238095,
+    "success_fraction_range": [
+      0.15571428571428572,
+      0.16333333333333333
+    ],
+    "slo_fraction_all": 0.01904761904761905,
+    "slo_fraction_all_range": [
+      0.017142857142857144,
+      0.02095238095238095
+    ],
+    "p95_ms": 99.9505080857034,
+    "p95_ms_range": [
+      99.02563321428488,
+      100.87538295712193
+    ],
+    "p99_ms": 101.72295842715016,
+    "p99_ms_range": [
+      100.96519898001361,
+      102.48071787428671
+    ],
+    "cache_hit_fraction": 0.0,
+    "cache_hit_fraction_range": [
+      0.0,
+      0.0
+    ],
+    "mean_batch": 7.681715063520871,
+    "mean_batch_range": [
+      7.578947368421052,
+      7.7844827586206895
+    ],
+    "dispatch_lag_p95_ms": 73.62988391428898,
+    "dispatch_lag_p95_ms_range": [
+      2.0240105142846687,
+      145.2357573142933
+    ],
+    "requests": 4200,
+    "successes": 670,
+    "rejected": 2253,
+    "timeouts": 1277,
+    "other_errors": 0
+  },
+  {
+    "rate": 1400,
+    "arm": "batch_int8",
+    "trials": 2,
+    "goodput_rps": 9.690745931630314,
+    "goodput_rps_range": [
+      3.8686158306685208,
+      15.512876032592107
+    ],
+    "throughput_rps": 239.50951149257145,
+    "throughput_rps_range": [
+      236.6303349758912,
+      242.38868800925167
+    ],
+    "success_fraction": 0.17666666666666667,
+    "success_fraction_range": [
+      0.17476190476190476,
+      0.17857142857142858
+    ],
+    "slo_fraction_all": 0.007142857142857143,
+    "slo_fraction_all_range": [
+      0.002857142857142857,
+      0.011428571428571429
+    ],
+    "p95_ms": 101.05748381427873,
+    "p95_ms_range": [
+      100.97156307144814,
+      101.1434045571093
+    ],
+    "p99_ms": 104.00069153999766,
+    "p99_ms_range": [
+      101.99096157431995,
+      106.01042150567537
+    ],
+    "cache_hit_fraction": 0.0,
+    "cache_hit_fraction_range": [
+      0.0,
+      0.0
+    ],
+    "mean_batch": 7.571062271062271,
+    "mean_batch_range": [
+      7.4945054945054945,
+      7.647619047619048
+    ],
+    "dispatch_lag_p95_ms": 55.565618046398406,
+    "dispatch_lag_p95_ms_range": [
+      2.269140357100241,
+      108.86209573569657
+    ],
+    "requests": 4200,
+    "successes": 742,
+    "rejected": 2260,
+    "timeouts": 1198,
+    "other_errors": 0
+  },
+  {
+    "rate": 1400,
+    "arm": "batch_cache",
+    "trials": 2,
+    "goodput_rps": 1305.027368622908,
+    "goodput_rps_range": [
+      1296.0190500705478,
+      1314.0356871752683
+    ],
+    "throughput_rps": 1382.8217638760311,
+    "throughput_rps_range": [
+      1367.0247020713407,
+      1398.6188256807213
+    ],
+    "success_fraction": 0.9904761904761905,
+    "success_fraction_range": [
+      0.9809523809523809,
+      1.0
+    ],
+    "slo_fraction_all": 0.9347619047619048,
+    "slo_fraction_all_range": [
+      0.93,
+      0.9395238095238095
+    ],
+    "p95_ms": 33.016714035731795,
+    "p95_ms_range": [
+      30.964769621411378,
+      35.06865845005222
+    ],
+    "p99_ms": 75.5845682036101,
+    "p99_ms_range": [
+      61.50185839864015,
+      89.66727800858006
+    ],
+    "cache_hit_fraction": 0.8648774849745724,
+    "cache_hit_fraction_range": [
+      0.8621359223300971,
+      0.8676190476190476
+    ],
+    "mean_batch": 2.7804363124560165,
+    "mean_batch_range": [
+      2.7241379310344827,
+      2.836734693877551
+    ],
+    "dispatch_lag_p95_ms": 2.779925382134251,
+    "dispatch_lag_p95_ms_range": [
+      2.2554727000141384,
+      3.3043780642543634
+    ],
+    "requests": 4200,
+    "successes": 4160,
+    "rejected": 0,
+    "timeouts": 40,
+    "other_errors": 0
+  }
+]

@@ -1,0 +1,7 @@
+# Workload and model provenance
+
+Both compact decoder checkpoints and the SentencePiece tokenizer come from the companion `llm-post-training-lab` reference experiment. `router.pt` is the seed-13 dense full-fine-tuned model (202,368 parameters). `pretrained.pt` is its upstream shared causal-language-model checkpoint. They are small experimental models, not production LLMs. The architecture code is reused from that companion project with a new incremental decoding method.
+
+`requests.jsonl` contains its 144 held-out descriptions of public SciPy 1.17.0 APIs, not invented prompts or proprietary records. The descriptions were extracted, normalized, and redacted as part of the earlier lab. The service receives only `text`; identifiers and labels are used exclusively by the evaluation harness. Load tests repeat these records with a deliberately hot-key workload. `provenance.json` records original paths, upstream package versions and SHA-256 digests. No remote downloads or credentials are needed to run the reference experiment.
+
+Upstream notices for SciPy, Python, and scikit-learn (the sources of the original training corpus) are included in `licenses/`. The proposed MIT license applies to original implementation code, not upstream documentation. The inherited model was trained on public Python and scikit-learn documentation and adapted to SciPy API descriptions. See the companion project for training and grouped split details. No customer data or CAE/OneClick artifacts are included.

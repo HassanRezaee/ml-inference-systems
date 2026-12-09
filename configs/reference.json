@@ -1,0 +1,1 @@
+{"rates":[150,600,1400],"duration_s":1.5,"repeats":2,"threads":1,"slo_ms":30,"deadline_ms":100,"generation_prompts":16}

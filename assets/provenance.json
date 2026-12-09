@@ -1,0 +1,58 @@
+{
+  "source": "Companion llm-post-training-lab reference experiment (seed 13 router; shared pretrained decoder).",
+  "upstream": {
+    "python": "3.13.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "pretraining": {
+      "train": 336,
+      "validation": 59
+    },
+    "routing": {
+      "train": 264,
+      "validation": 61,
+      "test": 144
+    },
+    "pretraining_chars": {
+      "train": 1443023,
+      "validation": 301347
+    },
+    "sha256": {
+      "pretrain_train.jsonl": "c13edc93a225a04b176bf96a784a8a6a16271ee9eb49c7f8d52d6c8f25a24e88",
+      "pretrain_validation.jsonl": "07865d11daf21f9b13b6ccf386fea79bb42c80304ec2272def69de55123688bf",
+      "routing_test.jsonl": "20d3b8cb1a4f4c3e7b1489588ea8ebbd9524924b75e51d44ca759817029f052e",
+      "routing_train.jsonl": "9abd04eb3fc6477357962379b4093759f94599298bbff7c97f460a1f9a895e70",
+      "routing_validation.jsonl": "efd69fa868ba35f83591264a461c6018f7d092343183f1321d4bd95daa0e7277"
+    }
+  },
+  "assets": {
+    "assets/router.pt": {
+      "original_path": "reports/reference/full_clean.pt",
+      "sha256": "119bb065df7bb53ec8828fc9447cbf1e3053f7f79ea4db09b8f79af7b6f04118"
+    },
+    "assets/pretrained.pt": {
+      "original_path": "reports/reference/pretrained.pt",
+      "sha256": "43a6fbd4274e9ad128ab358a1f107380831ee7b7f2ff86fc9a4caed5043cbe29"
+    },
+    "assets/tokenizer.model": {
+      "original_path": "reports/reference/tokenizer.model",
+      "sha256": "ed76464bb2cff4f0262223b05182c1167a3a5a67bba9e3f34e708fbd4b4ce0f9"
+    },
+    "assets/requests.jsonl": {
+      "original_path": "data/routing_test.jsonl",
+      "sha256": "20d3b8cb1a4f4c3e7b1489588ea8ebbd9524924b75e51d44ca759817029f052e"
+    },
+    "assets/licenses/python.txt": {
+      "original_path": "data/licenses/python.txt",
+      "sha256": "78b12c3a81360b357002334f0e70ea0e92eebf7a9b358805c03c48484945f3bb"
+    },
+    "assets/licenses/scikit-learn.txt": {
+      "original_path": "data/licenses/scikit-learn.txt",
+      "sha256": "fde6cdc0a86c65a845af17086f964f7a38d934467b7f36203894af30ecee7640"
+    },
+    "assets/licenses/scipy.txt": {
+      "original_path": "data/licenses/scipy.txt",
+      "sha256": "4daf14e37432e7026165979ecb7a39930707a3e89bef4876cfaf9dad36ed364a"
+    }
+  }
+}
